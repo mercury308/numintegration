@@ -1,0 +1,10 @@
+Each of the .rs files were tested, researched, and created individually without the use of AI.
+I had specifically used AI only for the purposes of testing my code and creating a functionality / instructions TXT file.
+Below are the prompts I had used internally within GitHub CoPilot inside of Visual Studio Code:
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. I have created Rust files that are supposed to model numerical integration, each using f(x) = x^2 as a test function and taking in a upper/lower limit and number of subintervals.
+Run each .rs file and compare their results, check for mathematical accuracy, if they are not mathematically accurate, fix them.
+2. Debug each file and check for any potential logical and runtime errors.
+3. Make me a .txt file explaining the functionality of each of the .rs files (the test function used, each file's purpose, what each .rs file does)
+4. Add instructions on how to run the .rs files to FUNCTIONALITY.txt
